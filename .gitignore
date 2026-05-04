@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+.pytest_cache/
+venv/
+.venv/
+env/
+
+# Node
+node_modules/
+frontend/vendor/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build
+dist/
+build/
+
+# Artefacts
+local_data/
+
+# Logs / validation artifacts
+*.log
+*.exit
+validation_*
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

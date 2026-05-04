@@ -1,0 +1,21 @@
+{
+  "name": "dr-vikas-kathuria-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "react": "file:vendor/react",
+    "react-dom": "file:vendor/react-dom",
+    "react-router-dom": "file:vendor/react-router-dom"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "file:vendor/plugin-react",
+    "typescript": "file:vendor/typescript",
+    "vite": "file:vendor/vite"
+  }
+}

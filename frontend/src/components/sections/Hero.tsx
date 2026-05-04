@@ -1,0 +1,6 @@
+import type { SiteData } from '../../types';
+import { LinkButton } from '../ui/LinkButton';
+import { Icon } from '../ui/Icon';
+export function Hero({ data }: { data: SiteData }) {
+  return <section className="hero"><div className="container hero-grid"><div className="hero-copy"><p className="eyebrow">Neurosurgery and spine surgery care</p><h1>Specialist brain and spine care led by Dr. Vikas Kathuria.</h1><p className="hero-lead">Consultation and surgical care for neurological, brain, spine, stroke, trauma, tumor, and movement disorder conditions across Hisar, Gurgaon, Rohtak, and Delhi NCR.</p><div className="hero-actions"><LinkButton to="/contact">Request consultation</LinkButton><LinkButton to="/services" variant="outline">View care areas</LinkButton></div><div className="hero-contacts"><a href={`tel:${data.doctor.phone}`}><Icon name="phone" /> {data.doctor.phone}</a><a href={`mailto:${data.doctor.email}`}><Icon name="mail" /> {data.doctor.email}</a></div></div><aside className="hero-panel"><h2>{data.doctor.name}</h2><p>{data.doctor.title}</p><dl><div><dt>Qualifications</dt><dd>MBBS, MS, MCh Neurosurgery</dd></div><div><dt>Consultation fee</dt><dd>{data.doctor.fee}</dd></div><div><dt>Clinic hours</dt><dd>10:00 AM to 7:00 PM</dd></div></dl></aside></div></section>;
+}

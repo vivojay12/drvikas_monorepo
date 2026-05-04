@@ -1,0 +1,5 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Brain and Spine Neuro Centre">
+  <rect width="64" height="64" rx="10" fill="#0b2c4a"/>
+  <path d="M19 34c0-9 6-16 14-16 7 0 12 5 12 12 0 5-3 9-8 11v6H27v-7c-5-2-8-4-8-6Z" fill="#ffffff" opacity=".95"/>
+  <path d="M32 20v25M24 31h16M27 24c3 3 6 3 10 0" stroke="#7fa68d" stroke-width="3" stroke-linecap="round" fill="none"/>
+</svg>
